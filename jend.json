@@ -1,19 +1,19 @@
 {
-    "version": "2.10.0",
+    "version": "2.11.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/darkprince558/JEND/releases/download/v2.10.0/jend_Windows_x86_64.zip",
+            "url": "https://github.com/darkprince558/JEND/releases/download/v2.11.0/jend_Windows_x86_64.zip",
             "bin": [
                 "jend.exe"
             ],
-            "hash": "e13e2d4a32198cfb1a234e757e31863e98c831e6bd35c3052be9165d372857bd"
+            "hash": "e796cba1fa30d95bb85f0d4dd7369174c68ae6fb4ab2d57d2411100b230131af"
         },
         "arm64": {
-            "url": "https://github.com/darkprince558/JEND/releases/download/v2.10.0/jend_Windows_arm64.zip",
+            "url": "https://github.com/darkprince558/JEND/releases/download/v2.11.0/jend_Windows_arm64.zip",
             "bin": [
                 "jend.exe"
             ],
-            "hash": "94b71ad98cb193d931f53ef9e94da63cc7dd9f74ba4f6139ccf95f5b32d57482"
+            "hash": "debf0cbc8d52167385736927502a78d15a44dce8a1d213fe96cd3e76c52d1645"
         }
     },
     "homepage": "https://github.com/darkprince558/jend",

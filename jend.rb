@@ -5,21 +5,21 @@
 class Jend < Formula
   desc "JEND - Modern, secure, P2P file transfer."
   homepage "https://github.com/darkprince558/jend"
-  version "2.8.1"
+  version "2.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/darkprince558/JEND/releases/download/v2.8.1/jend_Darwin_x86_64.tar.gz"
-      sha256 "8993605080164c391ac45be6507b9c50eeba7f2c9dae6c7517a6ff4fd090203d"
+      url "https://github.com/darkprince558/JEND/releases/download/v2.9.0/jend_Darwin_x86_64.tar.gz"
+      sha256 "92eda76e85558a448cc52bfac2266fd3896e9d9094cdc3f59d53800ece41d29d"
 
       define_method(:install) do
         bin.install "jend"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/darkprince558/JEND/releases/download/v2.8.1/jend_Darwin_arm64.tar.gz"
-      sha256 "88ad1bc783e1e4b5ab032fdc51e35ffc9f92ef614eae37031d0d709f44fc861f"
+      url "https://github.com/darkprince558/JEND/releases/download/v2.9.0/jend_Darwin_arm64.tar.gz"
+      sha256 "9450af4eae69d0ace3d385b81d7c2bd324f206a43efa502b8fca78549d061d02"
 
       define_method(:install) do
         bin.install "jend"
@@ -29,15 +29,15 @@ class Jend < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/darkprince558/JEND/releases/download/v2.8.1/jend_Linux_x86_64.tar.gz"
-      sha256 "6c4e13df475f5e6ff473eb2e8b1b85b98ee7b7f94d5aae4e64a72d1db1793647"
+      url "https://github.com/darkprince558/JEND/releases/download/v2.9.0/jend_Linux_x86_64.tar.gz"
+      sha256 "4c9bd600f1581af7ba8477d78bbfb35f55e690362ee7e4796f886abe5be97120"
       define_method(:install) do
         bin.install "jend"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/darkprince558/JEND/releases/download/v2.8.1/jend_Linux_arm64.tar.gz"
-      sha256 "7e806ef8479857a1cfd9aaff24b7a8bf78b9039b16bf4504f4a7ae737fa9f50a"
+      url "https://github.com/darkprince558/JEND/releases/download/v2.9.0/jend_Linux_arm64.tar.gz"
+      sha256 "f83968334c624e18ecb0f34b4d19a6515c65a277eef8504e17de4854efdb6fe4"
       define_method(:install) do
         bin.install "jend"
       end
